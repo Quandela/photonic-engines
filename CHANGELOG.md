@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3 — 2026-11
+
+No change to the library's behaviour: fixed-seed outputs are those of 0.2.1.
+
+### Documentation
+- README citations: author order of the frontier paper's entry as in the paper.
+
 ## 0.2.2 — 2026-11
 
 No change to the library's behaviour: fixed-seed outputs are those of 0.2.1.

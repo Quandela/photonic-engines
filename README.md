@@ -122,7 +122,7 @@ If you use photonic-engines in your work, please cite the paper that introduces 
 @article{senellart2026frontiers,
   title   = {The simulability frontiers of photonic quantum computing},
   author  = {Senellart, Jean and Stott, Benjamin and Wein, Stephen and
-             Cuenca Gomez, Esperanza and Senellart, Pascale and Emeriau, Pierre-Emmanuel and Mansfield, Shane},
+             Cuenca Gomez, Esperanza and Senellart, Pascale and Mansfield, Shane and Emeriau, Pierre-Emmanuel},
   journal = {arXiv preprint arXiv:2611.12876},
   year    = {2026}
 }
